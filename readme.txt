@@ -20,16 +20,16 @@
         1<p>
         1line break
         1horizontal rule
-        0a <div> to contain current date
+        0<div> to contain current date
     Links and Lists
-        0hyperlink <href> used for <nav> bar
+        1hyperlink <href> used for <nav> bar
         1<ol> and <ul>
     Tables
         1table with a caption
         1table with four columns and three rows
     Semantic and Misc
-        0strong <s> to bolden Text
-        0<em> to italicize
+        1strong <s> to bolden Text
+        1<em> to italicize
     Interactive and Scripting
         0JS that populates <div> with current date
         0JS to write a message or value to the console
