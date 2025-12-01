@@ -36,37 +36,37 @@
 
 ##  B. cover-letter.html
     Basic Struct
-        <html>
-        <head>
-        <title>
-        <body>
+        1<html>
+        1<head>
+        1<title>
+        1<body>
     Content Orginization
-        <header>
-        <nav>
-        <main>
-        <section>
-        <footer>
-        <article>
+        1<header>
+        1<nav>
+        1<main>
+        0<section>
+        1<footer>
+        1<article>
     Text and Content
-        <span>
-        <p>
-        horizontal rule *** ?
-        <s> to bolden
-        <em> to italicize
-        <mark> *** ?
+        0<span>
+        1<p>
+        1horizontal rule
+        1<s> to bolden
+        1<em> to italicize
+        1<mark>
 
 ##  C. career-goals.html
     Basic Struct
-        <html>
-        <head>
-        <title>
-        <body>
+        1<html>
+        1<head>
+        1<title>
+        1<body>
     Content Organization
-        <header>
-        <nav>
+        1<header>
+        1<nav>
             links to other documents in the portfolio
-        <main>
-        <footer>
+        1<main>
+        1<footer>
     Text and Content
         image
         audio
