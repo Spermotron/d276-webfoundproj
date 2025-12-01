@@ -20,7 +20,7 @@
         1<p>
         1line break
         1horizontal rule
-        0<div> to contain current date
+        1<div> to contain current date
     Links and Lists
         1hyperlink <href> used for <nav> bar
         1<ol> and <ul>
@@ -31,8 +31,8 @@
         1strong <s> to bolden Text
         1<em> to italicize
     Interactive and Scripting
-        0JS that populates <div> with current date
-        0JS to write a message or value to the console
+        1JS that populates <div> with current date
+        1JS to write a message or value to the console
 
 ##  B. cover-letter.html
     Basic Struct
@@ -44,11 +44,11 @@
         1<header>
         1<nav>
         1<main>
-        0<section>
+        1<section>
         1<footer>
         1<article>
     Text and Content
-        0<span>
+        1<span>
         1<p>
         1horizontal rule
         1<s> to bolden
@@ -68,10 +68,10 @@
         1<main>
         1<footer>
     Text and Content
-        image
-        audio
-        video
-        <form> (contact me)?
+        1image
+        1audio
+        1video
+        1<form>
 
 ##  D. stylesheet.css
         element selector

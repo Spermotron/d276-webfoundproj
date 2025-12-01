@@ -1,5 +1,109 @@
-nav {
+/* stlyes.css */
+
+* {
+    font-family: Calibri, Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    z-index: 1000;
+    padding: 5px 20px;
+    /* box-shadow: 0 2px 4px rgba(0,0,0,0.2); */
+    border: 1px solid red; /* BORDER COLOR USED FOR DEBUGGING */
+    
+}
+
+header ul {
     display: flex;
-    gap: 20PX;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
     padding: 0;
+    margin: 10px 0;
+    border: 1px solid red;
+}
+
+header ul li {   
+    border: 1px solid red;
+}
+
+header h1 {
+    text-align: center;
+    border: 1px solid red;
+}
+
+nav {
+    margin: 5px 0;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+}
+
+#skills {
+    scroll-margin-top: 200px;
+}
+
+#experience, #education, #professional_summary {
+    scroll-margin-top: 150px;
+}
+
+header ul li {
+    font-weight: bold;
+    color: #333;
+}
+
+#info {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    height: 75px;
+    border: 1px solid red;
+}
+
+#info h1 {
+    margin: 0;
+}
+
+#contact {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    align-items: center;
+    height: 75px;
+}
+
+body {
+    /* padding: 0; */
+}
+
+#skills {
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid red; */
+}
+
+.column {
+    margin: 0;
+    padding-left: 20px;
+    list-style: disc inside;
+    border: 1px solid red;
+}
+
+footer {
+    padding-top: 150px;
 }
