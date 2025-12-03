@@ -219,6 +219,10 @@ footer div {
     font-size: .9rem;
 }
 
+.emphasis {
+    font-style: italic;
+}
+
 /* Career Goals formatting */
 .career {
     padding: 10px;
